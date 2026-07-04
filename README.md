@@ -51,9 +51,17 @@ El repositorio está organizado por día de estudio, separando la teoría, la pr
 - `BETWEEN`
 - `IN`
 
+### Día 3
+- `COUNT()`
+- `MAX()`
+- `MIN()`
+- `SUM()`
+- `AVG()`
+- `GROUP BY`
+- `HAVING`
+
 ## Organización del repositorio
 
-```
 sql-fundamentos/
 │
 ├── README.md
@@ -61,22 +69,25 @@ sql-fundamentos/
 │
 ├── apuntes/
 │   ├── Clase-01.md
-│   └── Clase-02.md
+│   ├── Clase-02.md
+│   └── Clase-03.md
 │
 ├── scripts/
 │   ├── dia-01/
-│   └── dia-02/
+│   ├── dia-02/
+│   └── dia-03/
 │
 ├── ejercicios/
 │   ├── dia-01/
-│   └── dia-02/
+│   ├── dia-02/
+│   └── dia-03/
 │
 ├── capturas/
 │   ├── dia-01/
-│   └── dia-02/
+│   ├── dia-02/
+│   └── dia-03/
 │
 └── proyectos/
-```
 
 ## Metodología de estudio
 
@@ -93,7 +104,7 @@ Cada día de estudio sigue el mismo proceso:
 
 - Día 1 completado
 - Día 2 completado
-- Día 3 en progreso
+- Día 3 completado
 
 ## Estado del proyecto
 

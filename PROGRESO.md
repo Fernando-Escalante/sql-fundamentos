@@ -61,3 +61,66 @@ Proyectos completados: **1** (Sistema de Clientes - En desarrollo)
 Documentación:  Al día
 
 GitHub:  Organizado
+
+## Día 3 - Funciones de Agregación
+
+**Estado:** ✅ Completado
+
+### Temas aprendidos
+
+- COUNT()
+- MAX()
+- MIN()
+- SUM()
+- AVG()
+- GROUP BY
+- HAVING
+
+**Calificación:** 100/100
+
+## Competencias adquiridas
+
+ Crear bases de datos
+
+ Crear tablas
+
+ Insertar registros
+
+ Consultar información
+
+ Actualizar registros
+
+ Eliminar registros
+
+ Filtrar información
+
+ Ordenar resultados
+
+ Buscar información parcial
+
+ Trabajar con rangos
+
+ Agrupar información
+
+ Generar reportes con funciones de agregación
+
+ ## Estadísticas
+
+Clases completadas: **3**
+
+Promedio actual: **97.33/100**
+
+Proyectos completados: (Sistema de Clientes - En desarrollo)
+
+Documentación:  Al día
+
+GitHub:  Organizado
+
+## Próximo objetivo
+
+📚 Día 4
+
+- Aprender JOIN
+- Relacionar tablas
+- Consultas entre múltiples tablas
+- Primeras consultas similares a un entorno laboral
