@@ -116,6 +116,8 @@ Actualmente me encuentro cursando el módulo de SQL Fundamentos como parte de mi
 
 Este módulo es el primer paso dentro de una ruta de aprendizaje más amplia, cuyo objetivo final es construir un **Sistema Bancario completo** utilizando SQL, RPG e IBM i.
 
+Última actualización: Día 3.
+
 ## Autor
 
 **Fernando**
